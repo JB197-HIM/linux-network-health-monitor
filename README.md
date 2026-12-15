@@ -50,3 +50,15 @@ Stop the monitor or server with **Ctrl+C**.
 ## Scope and limits
 
 This is a learning simulation running inside WSL. It demonstrates service checks, response-time logging, packet capture, and fault isolation. It does not monitor physical routers or replace a production monitoring platform.
+
+
+
+## Evidence
+
+### Outage and recovery log
+
+![Monitor log showing the service outage and recovery](screenshots/01-outage-recovery-log.png)
+
+### Packet capture
+
+![tcpdump summary of local HTTP traffic](screenshots/02-tcpdump-summary.png)
